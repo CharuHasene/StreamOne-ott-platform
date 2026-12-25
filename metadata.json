@@ -1,0 +1,6 @@
+{
+  "name": "StreamOne",
+  "description": "One Platform. Endless Entertainment. Full-stack OTT streaming platform with viewer app, smart entitlement engine, admin CMS, customer support console, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
